@@ -1,13 +1,15 @@
-SkyShark Romhack
+Sky Shark Bullet Visibility Fix
 ===
 
-Requires the (USA) ROM.
-MD5 check sum for the IPS file: `d7dbba2416c35b200a26c4b4441ec5b0`
-
-This romhack aims to make the game more accessible without changing the core gameplay by:
+This romhack for the USA NES release of Sky Shark aims to make the game more accessible by:
   - autofiring when the A button is depressed
-  - improve enemy bullet visibility by removing the color cycling and reducing their flicker 
-  - reducing the hitbox of the player's plane from 24x24 to 20x20
+  - improving enemy bullet visibility by making the bullets white instead of cycling through several colors
+  - reducing enemy bullet flicker by prioritizing these sprites in rendering
+  - marginally reducing the hitbox of the player's plane from 24x24 to 20x20
+  
+<img width="812" height="696" alt="Sky Shark bullet visibility fix" src="https://github.com/user-attachments/assets/8c4188f2-7836-4d72-92dc-45621872a0c3" />
+
+MD5 check sum for the IPS file: `d7dbba2416c35b200a26c4b4441ec5b0`
 
 Requirements
 ---
